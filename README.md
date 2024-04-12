@@ -60,6 +60,7 @@ If you're new to Spring, start with watching the [What is Spring?](https://www.y
 * [Spring Boot Blog REST API](https://github.com/osopromadze/Spring-Boot-Blog-REST-API), osopromadze - Building Restful CRUD APIs for a blog using Spring Boot, Spring Security, Mysql, JPA and Hibernate.
 * [Springy Store Microservices](https://github.com/mohamed-taman/Springy-Store-Microservices), Mohamed Taman - A conceptual simple microservices-based project using Spring Boot and Spring Cloud, demonstrate how the Store services are created to be a cloud-native and 12-factor app agnostic.
 * [VueJS and Spring Boot](https://github.com/jonashackt/spring-boot-vuejs), Jonas Hecht - Example project showing how to build a Spring Boot App providing a GUI with Vue.js.
+* [Reactive Spring Backend (Kotlin)](https://github.com/u-ways/modern-reactive-spring-backend-kotlin) - u-ways e. - A reactive microservice implementation driven via ATDD using jOOQ, flyway, RabbitMQ and Testcontainers to demonstrate reactive patterns in Webflux via a production-like project.
 
 ## Other Resources
 
