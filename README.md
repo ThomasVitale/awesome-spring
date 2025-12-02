@@ -16,6 +16,8 @@ If you're new to Spring, start with watching the [What is Spring?](https://www.y
 * [Other Resources](#other-resources)
   * [Blogs](#blogs)
   * [YouTube Channels and Playlists](#youtube-channels-and-playlists)
+  * [Testing](#testing)
+  * [Project Scaffolding](#project-scaffolding)
 * [Contributing](#contributing)
 
 ## Books
@@ -89,6 +91,10 @@ _A collection of awesome YouTube channels and playlists about the Spring landsca
 * [Spring Developer](https://www.youtube.com/user/SpringSourceDev/) - The official YouTube channel for the Spring project.
 * [Spring I/O Conference](https://www.youtube.com/c/SpringIOConference/) - Videos of keynotes and talks from all the past editions of the Spring I/O Conference.
 * [Spring Tips](https://www.youtube.com/playlist?list=PLgGXSWYM2FpPw8rV0tZoMiJYSCiLhPnOc) - Video playlist with tips and tutorials about Spring by Josh Long.
+
+### Testing
+
+* [BitDive](https://bitdive.io) - Zero-code integration testing platform for Spring Boot that generates tests from runtime application behavior.
 
 ### Project Scaffolding
 
